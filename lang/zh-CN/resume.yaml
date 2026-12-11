@@ -1,13 +1,13 @@
 lang: zh
 title: 李耀东 - 简历
-description: 李耀东，AI 落地工程师与全栈技术负责人。
+description: 李耀东，前线部署工程师与全栈技术负责人。
 about:
   title: 关于我
   section1: 拥有
   section2: 年软件开发与交付经验。
   section3: 与业务团队一起明确需求和验收标准，再把 AI 功能做进实际工作流程，让团队能独立使用和持续改进。
 name: 李耀东
-job_title: AI 落地工程师（FDE）
+job_title: 前线部署工程师（FDE）
 education:
   title: 教育与资格
   school: 宝鸡文理学院
@@ -41,7 +41,7 @@ project:
   role: 职位
   history:
     - name: ai-fde-edtech
-      role: "AI 落地工程师（FDE）"
+      role: "前线部署工程师（FDE）"
       title: "英语教育科技公司"
       contents:
         - "带领跨职能团队在 3 个月内上线 4 款英语学习 App，培训非开发同事使用 AI 编程 Agent 实现和测试功能。"
@@ -59,6 +59,7 @@ project:
         - "主导区块链命名产品的 Web 开发，与链上工程师协作完成智能合约和多链数据集成。"
         - "基于索引服务与 Subgraph 开发钱包收益分析，覆盖 1,000 万笔以上交易记录。"
         - "开发 React Native 钱包的密钥加密存储、生物识别和 Passkey 登录功能。"
+        - "将 Cursor 和 Claude Code 用于实际开发，通过回归检查验证 Agent 生成的代码和数据处理流程。"
       link: ""
       date: "2024 年 5 月至 2026 年 5 月 · 远程"
       tech_stack: TypeScript, React, Next.js, React Native, Expo, Python
@@ -70,6 +71,7 @@ project:
         - "主导核心架构并开发软件供应链安全 SaaS，使用 Neo4j 实现图搜索。"
         - "用 BullMQ 和 Redis 实现异步处理，并在 AWS 部署无服务器服务。"
         - "实现 API 认证与按量计费，并设计面向第三方集成的开放 API。"
+        - "使用 Node.js、Koa 和 Amazon DocumentDB 开发后端服务，并推动迭代计划与复盘。"
       link: deepbits.com
       date: "2022 年 5 月至 2024 年 3 月 · 远程，美国"
       tech_stack: React, Node.js, Koa, DocumentDB, BullMQ, Redis, Neo4j, AWS
@@ -80,6 +82,7 @@ project:
       contents:
         - "搭建并维护 WordPress 内容发布平台，集成支付、邮件订阅和数据分析。"
         - "在后续咨询项目中，使用 Grok Bot 搭建新闻发布自动化平台，支持 Pandaily 官网和 X 账号。"
+        - "使用 AMP 优化文章加载并进行 SEO 优化，结合读者行为数据调整网站设计。"
       link: pandaily.com
       date: "2021 年 1 月至 2022 年 4 月 · 远程，北京"
       tech_stack: WordPress, AWS, Stripe, Mailchimp, GA4, Grok Bot
@@ -90,6 +93,7 @@ project:
       contents:
         - "带领前端团队把遗留酒店管理系统迁移到由 Ruby on Rails 提供后端支持的 React 单页应用。"
         - "为酒店管理流程开发动态表单构建器和日历。"
+        - "建立前端编码与审查规范，通过代码审查和结对编程支持团队完成迁移。"
       link: airhost.sg
       date: "2020 年 5 月至 2021 年 1 月 · 远程，新加坡"
       tech_stack: React, Ruby on Rails, Jest, AWS
@@ -100,6 +104,8 @@ project:
       contents:
         - "带领前端团队将航空订票系统从遗留架构迁移至 React 和 Redux。"
         - "设计兼容旧 .NET MVC 系统的国际化方案，并与设计团队共建可复用组件库。"
+        - "通过 A/B 测试验证订票流程改动，并推动落实 WCAG 无障碍实践。"
+        - "通过代码审查和技术工作坊带教前端工程师，并参与技术面试。"
       link: thoughtworks.com
       date: "2016 年 10 月至 2020 年 5 月 · 西安"
       tech_stack: React, Redux, TypeScript, Jest, .NET MVC
@@ -128,5 +134,7 @@ hobby:
     - "会议录音采集：用搜狗 E1 和桌面应用搭建录音流程，桌面端同时录制麦克风和系统音频，供后续转写。"
     - "开发 AI 翻译等 Chrome 扩展，并实现 Raft 集成。"
     - "本地 AI 实验室：在 Proxmox VE 上运行本地模型推理，实验语音识别和语音合成。"
+    - "Maliang AI 绘图（maliang.app）：使用 Next.js 和 Cloudflare 开发 Web 界面，通过 Discord 接入 Midjourney 绘图流程。"
+    - "在线漫画阅读（toontoonimanga.com）：使用 Next.js 开发阅读网站，以 Strapi 管理内容。"
 experience:
   name: 工作经历
