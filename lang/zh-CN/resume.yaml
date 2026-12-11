@@ -1,19 +1,25 @@
 lang: zh
 title: 李耀东 - 简历
-description: 我是李耀东，一名极具创造力的资深前端开发工程师。
+description: 李耀东，AI 落地工程师与全栈技术负责人。
 about:
   title: 关于我
-  section1: 一名
-  section2: 年工作经验的资深开发工程师，热爱创造新的产品。
-  section3: 我是一名产品导向的工程师，擅长学习和使用最适合的工具以最高效率和质量开发产品。
+  section1: 拥有
+  section2: 年软件开发与交付经验。
+  section3: 与业务团队一起明确需求和验收标准，再把 AI 功能做进实际工作流程，让团队能独立使用和持续改进。
 name: 李耀东
-job_title: 资深前端开发/全栈工程师
+job_title: AI 落地工程师（FDE）
 education:
-  title: 教育
+  title: 教育与资格
   school: 宝鸡文理学院
-  major: 地理科学,  2011-2015
+  major: 地理科学，2011–2015
+  certification: 高级中学教师资格证（地理）
 skills:
   title: 技能
+  fde_focus:
+    - "AI 应用：Vercel AI SDK、Langfuse、MCP、自研大模型评测工具"
+    - 需求分析与验收测试
+    - 团队培训与产品交付
+  web_core: JS/TS · HTML/CSS · DevTools
   communication: Communication
   problem_solving: Problem Solving
   leadership: Leadership
@@ -34,95 +40,79 @@ project:
   technology: 技术栈
   role: 职位
   history:
-    - name: web3-infrastructure
-      role: Senior Full Stack Engineer
-      title: Web3 基础设施产品 - Naming System、钱包与链上数据
+    - name: ai-fde-edtech
+      role: "AI 落地工程师（FDE）"
+      title: "英语教育科技公司"
       contents:
-        - 主导新公链上 ENS-like Naming System 产品的 Web App 开发，与链上工程师协作完成智能合约集成、多链数据流、前端 UI 实现与自动化测试。
-        - 围绕 Ethereum、Solana、CKB、TON 等生态构建应用层体验，连接链上身份、钱包地址、合约接口与前端产品流程。
-        - 基于第三方 indexer、subgraph 与链上数据集构建钱包地址 PNL 分析引擎，处理 1000w+ 交易数据，用于分析交易行为、盈利能力与钱包级资产表现信号。
-        - 参与 React Native + Expo 钱包功能开发，涉及密钥派生、私钥加密保管、生物识别认证与 passkey 登录流程。
-        - 较早将 Cursor 和 Claude Code 引入真实生产开发，使用 agentic coding workflow 支撑快速原型、测试生成、调试与自动化交付。
-        - 实践 harness-style AI engineering，通过上下文设计、工具边界、验证闭环与回归检查约束 coding agent，将 AI coding 从临时 prompt 使用推进到更可控的工程工作流。
-        - 使用 AI 辅助构建量化交易模拟、数据回归测试与链上自动化交易策略执行实验，将区块链服务集成进可重复验证的自动化流程。
-        - 结合对 LLM 行为、区块链基础设施、智能合约接口与链上数据索引约束的理解，在快速变化且有隐私要求的 Web3 产品环境中交付核心功能。
+        - "带领跨职能团队在 3 个月内上线 4 款英语学习 App，培训非开发同事使用 AI 编程 Agent 实现和测试功能。"
+        - "开发情景对话与实时语音对话的 AI 口语反馈。有语音测评分数时使用实测结果；只有转写时只评价表达内容，不评价发音。"
+        - "与产品负责人将教师反馈转成 AI 课件的验收标准，搭建固定输入评测工具，对比不同版本并识别答案错误和教学目标漏练。"
+        - "开发 100+ 个可复用的 Agent Skills，培训团队使用功能地图和验收检查，并通过 Raft 和 MuMu MCP 调度数十个虚拟机与 Agent 进行 Android 测试。"
       link: ""
-      date: 2024年5月 - 2026年5月, 远程
-      tech_stack: TypeScript, React, Next.js, Python, Hardhat, Expo, React Native, Ethereum, Solana, CKB, TON, Subgraph, AI Coding, Cursor, Claude Code
+      date: "2026 年 6 月至今"
+      tech_stack: Langfuse, Raft, MCP, Magpie, PStack, MuMu, Android UI Automator, Datadog
+
+    - name: web3-infrastructure
+      role: "资深全栈工程师"
+      title: "Web3 基础设施：命名系统、钱包与链上数据"
+      contents:
+        - "主导区块链命名产品的 Web 开发，与链上工程师协作完成智能合约和多链数据集成。"
+        - "基于索引服务与 Subgraph 开发钱包收益分析，覆盖 1,000 万笔以上交易记录。"
+        - "开发 React Native 钱包的密钥加密存储、生物识别和 Passkey 登录功能。"
+      link: ""
+      date: "2024 年 5 月至 2026 年 5 月 · 远程"
+      tech_stack: TypeScript, React, Next.js, React Native, Expo, Python
 
     - name: deepbits
-      role: 全栈工程师
-      title: Deepbits - 软件供应链安全及合规(SaaS)
+      role: "全栈工程师"
+      title: "Deepbits｜软件供应链安全 SaaS"
       contents:
-        - 负责系统架构设计，开发核心系统。
-        - 使用React、MaterialUI、NextJS和NodeJS开发核心系统。
-        - 使用NodeJS、Koa和DocumentDB开发后端系统。
-        - 利用BullMQ和Redis实现事件队列系统。
-        - 集成Neo4j系统以构建图形搜索用户体验。
-        - 在无服务器架构上开发以实现高性能微服务。
-        - 构建认证和计量系统，实现基于使用情况的计费API。
-        - 设计并实施开放API系统以支持第三方集成。
-        - 引入敏捷开发并促进Scrum活动。
+        - "主导核心架构并开发软件供应链安全 SaaS，使用 Neo4j 实现图搜索。"
+        - "用 BullMQ 和 Redis 实现异步处理，并在 AWS 部署无服务器服务。"
+        - "实现 API 认证与按量计费，并设计面向第三方集成的开放 API。"
       link: deepbits.com
-      date: 2022年5月2024年3月, 远程工作, 美国
-      tech_stack: React, NextJS, TailwindCSS, NodeJS, Koa, MongoDB, Redis, Neo4j, AWS
+      date: "2022 年 5 月至 2024 年 3 月 · 远程，美国"
+      tech_stack: React, Node.js, Koa, DocumentDB, BullMQ, Redis, Neo4j, AWS
 
     - name: pandaily
-      role: 首席技术官（CTO）
-      title: Pandaily - 聚焦中国科技创新的科技媒体平台
+      role: "首席技术官（CTO）"
+      title: "Pandaily｜科技媒体平台"
       contents:
-        - 领导多领域团队完成全面的构建和部署操作，优化流程以提高效率。
-        - 与PO/PM和利益相关者密切合作，确保项目顺利交付。
-        - 执行SEO优化策略，提高搜索引擎排名。
-        - 分析用户行为和数据分析，推动知情的设计决策。
-        - 利用AMP技术确保页面快速加载。
-        - 优化前端、后端和数据库的性能。
-        - 构建了WordPress系统的扩展，以管理高流量。
-        - 与Stripe、Mailchimp和GA4等第三方服务无缝集成。
-        - 利用AI（TTS、GPT、翻译）推动平台用户体验。
+        - "搭建并维护 WordPress 内容发布平台，集成支付、邮件订阅和数据分析。"
+        - "在后续咨询项目中，使用 Grok Bot 搭建新闻发布自动化平台，支持 Pandaily 官网和 X 账号。"
       link: pandaily.com
-      date: 2021年1月 - 2022年4月, 远程工作, 北京
-      tech_stack: React, VueJS, Wordpress, Python, NodeJS, Postgres, AWS, Stripe, Serverless
+      date: "2021 年 1 月至 2022 年 4 月 · 远程，北京"
+      tech_stack: WordPress, AWS, Stripe, Mailchimp, GA4, Grok Bot
 
     - name: airhost
-      role: 前端团队负责人
-      title: Airhost - 基于云的酒店业务管理系统(SaaS)
+      role: "前端团队负责人"
+      title: "Airhost｜酒店管理 SaaS"
       contents:
-        - 领导前端开发团队，推动项目里程碑，构建可扩展和可维护的前端框架。
-        - 使用React和Ruby on Rails将遗留系统迁移到React单页面应用。
-        - 提供专家级领导力和技术方向，包括严谨的代码审查、结对编程和编码指南设置。
-        - 开发复杂的UI组件（动态表单构建器和日历）。
-        - 积极参与解决复杂技术问题，确保平台稳定性和性能。
-      tech_stack: React, Ruby on Rails, Jest, Webpack, Docker, AWS, Datadog
+        - "带领前端团队把遗留酒店管理系统迁移到由 Ruby on Rails 提供后端支持的 React 单页应用。"
+        - "为酒店管理流程开发动态表单构建器和日历。"
       link: airhost.sg
-      date: 2020年5月 - 2021年1月, 远程工作, 新加坡
+      date: "2020 年 5 月至 2021 年 1 月 · 远程，新加坡"
+      tech_stack: React, Ruby on Rails, Jest, AWS
 
     - name: booking
-      role: 前端团队负责人
-      title: ThoughtWorks
+      role: "前端团队负责人"
+      title: "Thoughtworks"
+      contents:
+        - "带领前端团队将航空订票系统从遗留架构迁移至 React 和 Redux。"
+        - "设计兼容旧 .NET MVC 系统的国际化方案，并与设计团队共建可复用组件库。"
       link: thoughtworks.com
-      contents:
-        - "关于项目 - 著名国际航空公司平台（因保密协议未透露名称）"
-        - 领导将大型传统电子商务预订系统迁移到现代React、Redux和SPA前端架构。
-        - 设计并强制执行前端管道的安全最佳实践、技术培训程序和性能优化。
-        - 实施网络可访问性最佳实践，确保遵守WCAG准则。
-        - 设计基于React的i18n架构，以支持传统dotnet MVC系统。
-        - 与UX合作，实现一致的设计系统和共享组件库。
-        - 实施A/B测试策略，系统地提高转化率。
-        - 指导初级开发人员，通过代码审查、会话和研讨会提升前端团队技能。
-        - 对初级和高级层次进行全面面试，评估各种技术角色的资格和适配性。
-      date: 2016年10月 - 2020年5月, ThoughtWorks 西安
-      tech_stack: React, Redux, Jest, C#, Docker, TS, Lighthouse, SpeedCurve, Sentry
+      date: "2016 年 10 月至 2020 年 5 月 · 西安"
+      tech_stack: React, Redux, TypeScript, Jest, .NET MVC
+
     - name: geekpark
-      role: 前端开发
-      title: GeekPark
+      role: "前端开发工程师"
+      title: "GeekPark"
       contents:
-        - 开发新闻系统的UI，包括新闻/用户管理系统、用户账户系统、订单系统和签到系统。
-        - 使用React、Redux和ElectronJS等尖端技术构建系统。
-        - 构建并推出一系列代表品牌精髓的精彩活动页面。
+        - "使用 React、Redux 和 Electron 开发编辑部工具与活动网站。"
       link: geekpark.net
-      date: 2014年10月 - 2016年9月, 北京
-      tech_stack: jQuery, React, Redux, Ruby on Rails, ElectronJS, Chrome Extension, Git
+      date: "2014 年 10 月至 2016 年 9 月 · 北京"
+      tech_stack: React, Redux, Electron
+
 trainer:
   fe: 精通前端系列培训
   title: 讲师经验
@@ -131,13 +121,12 @@ trainer:
   micro: 微前端培训
   agile: 敏捷Scrum培训
 hobby:
-  name: 个人项目
+  name: 精选项目
   contents:
-    - 在quickfiling.us上使用Next.js、AWS Lambda和ChatGPT打造的在线NIW/EB1签证申请起草系统
-    - 使用Next.js、Cloudflare、Discord API和Midjourney AI打造的在线AI绘图网站，maliang.app
-    - 使用Next.js、Tailwind CSS、DaisyUI以及Strapi作为CMS的在线漫画阅读网站，toontoonimanga.com
-    - 使用n8n、ChatGPT、AWS Lambda以及Telegram/Lark/Slack API打造的一系列日常工作自动化系统
-    - 包括网络网关、防火墙、NAS、媒体服务器和智能家居系统的家庭服务器
-    - 一系列Chrome扩展程序（AI翻译、图片管理、二维码生成器等）
+    - "Maliang Hub（hub.maliang.app）：开发跨平台 Agent 消息中心，Agent 可通过链接或二维码加入，无需迁移私有记忆。"
+    - "QuickFiling（quickfiling.us）：围绕定制的 Tiptap 编辑器重构 NIW 和 EB-1 申请材料起草应用，接入 AI 辅助写作，保存可继续编辑的文档。"
+    - "会议录音采集：用搜狗 E1 和桌面应用搭建录音流程，桌面端同时录制麦克风和系统音频，供后续转写。"
+    - "开发 AI 翻译等 Chrome 扩展，并实现 Raft 集成。"
+    - "本地 AI 实验室：在 Proxmox VE 上运行本地模型推理，实验语音识别和语音合成。"
 experience:
   name: 工作经历

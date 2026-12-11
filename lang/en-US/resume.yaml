@@ -1,19 +1,25 @@
 lang: en
 title: Yaodong Li - Resume
-description: I am Yaodong Li, a web developer who loves convert ideas into reality.
+description: Yaodong Li, AI Forward Deployed Engineer and full-stack engineering lead.
 about:
   title: About Me
-  section1: A passionately experienced front-end engineer with
-  section2: years of experience, who loves turning ideas into reality.
-  section3: A product-centric engineer, proficient in swiftly mastering new tools to tackle challenges and craft exceptional digital solutions.
+  section1: I’m a full-stack engineer with
+  section2: years of experience building and shipping software.
+  section3: "I work with domain teams to identify what’s blocking delivery and define what a good outcome looks like. Then I build the tools and feedback loops that help the team deliver and improve the workflow themselves."
 name: Yaodong Li
-job_title: Senior Front-end/Full Stack Engineer
+job_title: AI Forward Deployed Engineer
 education:
-  title: Education
+  title: Education & Certifications
   school: Baoji University of Arts and Sciences
   major: Geography Science,  2011-2015
+  certification: Senior High School Teacher Qualification Certificate (Geography), China
 skills:
   title: Skills
+  fde_focus:
+    - "Applied AI: Vercel AI SDK, Langfuse, MCP, custom LLM evaluation harnesses"
+    - Requirements / Acceptance Tests
+    - Team Enablement / Delivery
+  web_core: JS/TS · HTML/CSS · DevTools
   communication: Communication
   problem_solving: Problem Solving
   leadership: Leadership
@@ -34,64 +40,57 @@ project:
   technology: Tech Stack
   role: Role
   history:
+    - name: ai-fde-edtech
+      role: AI Forward Deployed Engineer (FDE)
+      title: English-learning EdTech Company
+      contents:
+        - "Led a cross-functional team that launched four English-learning apps in three months. Trained non-engineering teammates to build and test features with AI coding agents."
+        - "Built AI speaking feedback for guided conversations and live voice chat. Used speech-assessment scores for pronunciation when available and limited transcript-only feedback to what students said."
+        - "Worked with a product owner to turn teacher feedback into acceptance criteria for AI-generated lessons. Built a fixed-input evaluation harness to compare versions and flag incorrect answers and missed teaching objectives."
+        - "Developed 100+ reusable agent skills and trained teammates on feature maps and acceptance checks. Used Raft and MuMu MCP to coordinate Android testing across dozens of VMs and agents."
+      link: ""
+      date: Jun 2026 - Present
+      tech_stack: Langfuse, Raft, MCP, Magpie, PStack, MuMu, Android UI Automator, Datadog
+
     - name: web3-infrastructure
       role: Senior Full Stack Engineer
       title: Web3 Infrastructure Products - Naming System, Wallet, and On-chain Data Products
       contents:
-        - Led Web App development for ENS-like naming system products on emerging blockchain networks, collaborating closely with on-chain engineers on smart contract integration, multi-chain data flows, UI implementation, and automated testing.
-        - Integrated application-layer experiences across Ethereum, Solana, CKB, and TON ecosystems, connecting on-chain identity, wallet addresses, contract interfaces, and front-end product workflows.
-        - Built a wallet-address PNL analytics engine over 10M+ transaction records, using third-party indexers, subgraphs, and on-chain datasets to analyze trading behavior, profitability, and wallet-level performance signals at scale.
-        - Developed React Native + Expo wallet features involving key derivation, encrypted private-key storage, biometric authentication, and passkey-based login flows.
-        - Adopted Cursor and Claude Code early in production engineering, applying agentic coding workflows for rapid prototyping, test generation, debugging, and automation-heavy delivery.
-        - Practiced harness-style AI engineering by designing context, tool boundaries, verification loops, and regression checks around coding agents, turning AI coding from ad hoc prompting into a more controlled engineering workflow.
-        - Used AI-assisted development to build quantitative trading simulations, data regression tests, and automated on-chain strategy execution experiments, integrating blockchain services with repeatable validation pipelines.
-        - Shipped privacy-sensitive Web3 products under fast-changing requirements by combining deep knowledge of LLM behavior, blockchain primitives, smart contract interfaces, and on-chain data indexing constraints.
+        - "Led web development for blockchain naming products, integrating smart contracts and multi-chain data with on-chain engineers."
+        - "Built wallet profitability analytics over 10M+ transaction records using indexers and subgraphs."
+        - "Built React Native wallet features including encrypted key storage, biometric authentication, and passkey login."
       link: ""
       date: May 2024 - May 2026, Remote
-      tech_stack: TypeScript, React, Next.js, Python, Hardhat, Expo, React Native, Ethereum, Solana, CKB, TON, Subgraph, AI Coding, Cursor, Claude Code
+      tech_stack: TypeScript, React, Next.js, React Native, Expo, Python
 
     - name: deepbits
       role: Full Stack Engineer
       title: Deepbits - Software Supply Chain Security and Compliance(SaaS)
       contents:
-        - Led the design of the system architecture, developing the core system with a focus on innovation and efficiency.
-        - Spearheaded the development of the core system using React, MaterialUI, NextJS, and NodeJS, ensuring industry-leading practices.
-        - Pioneered backend with NodeJS/Koa/DocumentDB, resulting in operational excellence.
-        - Orchestrated the implementation of the event queue system with BullMQ and Redis.
-        - Directed the integration with Neo4j to craft a graph-based search user experience, revolutionizing data accessibility.
-        - Championed the adoption of serverless architecture to deploy high-performance microservices, achieving unparalleled scalability.
-        - Engineered the auth and metering system to roll out a usage-based billing API.
-        - Designed and executed an open API system for seamless third-party integration.
-        - Implemented agile methodologies, leading scrum events and team collaboration.
+        - "Led core architecture and built a software supply chain security SaaS, including graph-based search with Neo4j."
+        - "Built asynchronous processing with BullMQ and Redis and deployed serverless services on AWS."
+        - "Implemented authentication and usage metering for API billing, and designed public APIs for third-party integrations."
       link: deepbits.com
       date: May 2022 - Mar 2024, Remote, USA
-      tech_stack: React, NextJS, TailwindCSS, NodeJS, Koa, MongoDB, Redis, Neo4j, AWS
+      tech_stack: React, Node.js, Koa, DocumentDB, BullMQ, Redis, Neo4j, AWS
 
     - name: pandaily
       role: CTO
       title: Pandaily - Tech Media Platform Spotlighting China's Technology Innovation
       contents:
-        - Ensured smooth project delivery through close collaboration with PO/PM and stakeholders, aligning with strategic objectives.
-        - SEO optimization for enhanced search engine ranking, significantly boosting online visibility.
-        - Analyzed user behavior and data analytics, driving design decisions and UX experiences.
-        - Utilized AMP framework to secure fast page loading times and seamless experience.
-        - Architected a scalable WordPress system to manage high traffic volumes, demonstrating technical foresight and architectural acumen.
-        - Integrated with Stripe, Mailchimp, and GA4, expanding platform capabilities.
-        - Leveraged AI (TTS, GPT) to propel user experience, pioneering innovative solutions.
+        - "Architected and operated the WordPress publishing platform, with integrations for payments, newsletters, and analytics."
+        - "In a follow-up consulting engagement, built a news publishing automation platform with Grok Bot for Pandaily’s website and X account."
       link: pandaily.com
       date: Jan 2021 - Apr 2022, Remote, Beijing
-      tech_stack: React, VueJS, Wordpress, Python, NodeJS, Postgres, AWS, Stripe, Serverless
+      tech_stack: WordPress, AWS, Stripe, Mailchimp, GA4, Grok Bot
 
     - name: airhost
       role: Front-end Tech Lead
       title: Airhost - Cloud-based Hospitality Business Management System(SaaS)
       contents:
-        - Drove front-end development initiatives as the team leader, architecting scalable front-end frameworks and guiding the project to successful milestones.
-        - Transitioned the legacy system to a React SPA using React and Ruby on Rails, exemplifying technical leadership and vision.
-        - Provided expert leadership and direction, ensuring code quality and maintainability through rigorous reviews and guidelines.
-        - Innovated complex UI components, such as a dynamic form builder and calendar, enhancing product functionality.
-        - Tackled troubleshooting and resolved intricate technical issues, securing platform stability and performance.
-      tech_stack: React, Ruby on Rails, Jest, Webpack, Docker, AWS, Datadog
+        - "Led the front-end team through the migration of a legacy hospitality SaaS to a React single-page app backed by Ruby on Rails."
+        - "Built a dynamic form builder and calendar for property-management workflows."
+      tech_stack: React, Ruby on Rails, Jest, AWS
       link: airhost.sg
       date: May 2020 - Jan 2021, Remote, Singapore
 
@@ -100,26 +99,18 @@ project:
       title: ThoughtWorks
       link: thoughtworks.com
       contents:
-        - "About the project - Prominent international airline platform (Name withheld due to confidentiality agreement)"
-        - Masterminded the migration of a vast legacy e-commerce booking system to a modern React, Redux, and SPA front-end architecture, showcasing leadership in technological transformation.
-        - Instituted security best practices and technology training programs, elevating the technical prowess of the front-end team.
-        - Advocated for web accessibility, ensuring WCAG compliance and inclusive design.
-        - Formulated a React-based i18n architecture to support the legacy .NET MVC system, exemplifying cross-platform expertise.
-        - Collaborated with UX for a consistent design system and shared component library, fostering creativity and unity.
-        - Implemented A/B testing strategy to systematically enhance conversion rates, demonstrating a data-driven approach.
-        - Mentored junior developers, fostering skill development and professional growth within the team.
-        - Conducted extensive interviews for technical roles, ensuring robust talent acquisition and team composition.
+        - "Led the front-end team through a legacy airline booking system migration to React and Redux."
+        - "Designed an internationalization approach compatible with the legacy .NET MVC system and worked with designers on a shared component library."
       date: Oct 2016 - May 2020, ThoughtWorks Xi'an
-      tech_stack: React, Redux, Jest, C#, Docker, TS, Lighthouse, SpeedCurve, Sentry
+      tech_stack: React, Redux, TypeScript, Jest, .NET MVC
     - name: geekpark
       role: Front-end Developer
       title: GeekPark
       contents:
-        - Developed the UI for the news system, employing cutting-edge technologies such as React, Redux, and ElectronJS, to create a highly interactive and user-friendly interface.
-        - Launched a series of brand-representative fancy events pages, showcasing creative flair and technical expertise.
+        - "Built newsroom tools and event sites using React, Redux, and Electron."
       link: geekpark.net
       date: Oct 2014 - Sep 2016, Beijing
-      tech_stack: jQuery, React, Redux, Ruby on Rails, ElectronJS, Chrome Extension, Git
+      tech_stack: React, Redux, Electron
 trainer:
   fe: Interactive Front-end Mastery Workshop
   title: Trainer Experience
@@ -128,13 +119,12 @@ trainer:
   micro: Micro Front-end Training
   agile: Agile Scrum Training
 hobby:
-  name: Hobby Projects
+  name: Selected Projects
   contents:
-    - An online NIW/EB1 visa application drafting system at quickfiling.us, using Next.js, AWS Lambda, and ChatGPT
-    - An online AI drawing website, maliang.app, using Next.js, Cloudflare, Discord API, and Midjourney AI
-    - An online comics reading website, toontoonimanga.com, using Next.js, Tailwind CSS, DaisyUI, and Strapi as the CMS
-    - A series of automation systems for my daily work, using n8n, ChatGPT, AWS Lambda, and Telegram/Lark/Slack APIs
-    - A home lab server that includes a network gateway, firewall, NAS, media server, and smart home system
-    - A series of Chrome extensions (AI Translation, Image Upload Helper, QR Code Generator
+    - "Maliang Hub (hub.maliang.app): Built a messaging hub for agents across platforms. Agents join via a link or QR code without moving their private memory."
+    - "QuickFiling (quickfiling.us): Reworked an NIW and EB-1 petition drafting app around a custom Tiptap editor, integrating AI-assisted writing and saving editable documents."
+    - "Meeting Audio Capture: Built a workflow using a Sogou E1 recorder and a desktop app that captures microphone and system audio simultaneously for downstream transcription."
+    - "Built Chrome extensions for AI translation and browser workflows, including a Raft integration."
+    - "Local AI lab: Ran local model inference and experimented with speech recognition and text-to-speech on Proxmox VE."
 experience:
   name: Experience

@@ -339,8 +339,11 @@
                     </h3>
                     <div class="resume-body__section__body">
                         <ul class="resume-skills__list">
+                            ${{#resume.skills.fde_focus}}$
+                            <li><span class="resume-skills__name">${{.}}$</span></li>
+                            ${{/resume.skills.fde_focus}}$
                             <li>
-                                <span class="resumeconsole.log('', )-skills__name">JS/TS/HTML/CSS/PWA/Browser/Devtool
+                                <span class="resumeconsole.log('', )-skills__name">${{#resume.skills.web_core}}$${{.}}$${{/resume.skills.web_core}}$${{^resume.skills.web_core}}$JS/TS/HTML/CSS/PWA/Browser/Devtool${{/resume.skills.web_core}}$
                                 </span>
                                 <span class="resume-skills__score">5</span>
                             </li>
@@ -401,6 +404,9 @@
                     <div class="resume-body__section__body">
                         <h4>${{ resume.education.school }}$</h4>
                         <span>${{ resume.education.major }}$</span>
+                        ${{#resume.education.certification}}$
+                        <div>${{.}}$</div>
+                        ${{/resume.education.certification}}$
                     </div>
                 </div>
                 <div class="resume-body__section">
@@ -424,16 +430,7 @@
                         <li>${{ resume.session.passwordless }}$ - GDG Xi'an, 2023</li>
                     </ul>
                 </div>
-                <div class="resume-body__section">
-                    <h3 class="resume-body__section__heading">
-                        ${{ resume.hobby.name }}$
-                    </h3>
-                    <ul class="resume-body__section__body session-list">
-                        ${{#resume.hobby.contents}}$
-                        <li>${{.}}$</li>
-                        ${{/resume.hobby.contents}}$
-                    </ul>
-                </div>
+                ${{#resume.skills.web_core}}$
                 <div class="resume-body__section">
                     <h3 class="resume-body__section__heading">
                         ${{ resume.trainer.title }}$
@@ -446,6 +443,31 @@
                         <li>${{ resume.trainer.agile }}$</li>
                     </ul>
                 </div>
+                ${{/resume.skills.web_core}}$
+                <div class="resume-body__section">
+                    <h3 class="resume-body__section__heading">
+                        ${{ resume.hobby.name }}$
+                    </h3>
+                    <ul class="resume-body__section__body session-list">
+                        ${{#resume.hobby.contents}}$
+                        <li>${{.}}$</li>
+                        ${{/resume.hobby.contents}}$
+                    </ul>
+                </div>
+                ${{^resume.skills.web_core}}$
+                <div class="resume-body__section">
+                    <h3 class="resume-body__section__heading">
+                        ${{ resume.trainer.title }}$
+                    </h3>
+                    <ul class="resume-body__section__body session-list">
+                        <li>${{ resume.trainer.fe }}$</li>
+                        <li>${{ resume.trainer.tdd }}$</li>
+                        <li>${{ resume.trainer.tech_lead }}$</li>
+                        <li>${{ resume.trainer.micro }}$</li>
+                        <li>${{ resume.trainer.agile }}$</li>
+                    </ul>
+                </div>
+                ${{/resume.skills.web_core}}$
             </div>
             <div class="resume-body__side resume-body__side--main">
                 <div class="resume-body__section">
